@@ -134,6 +134,12 @@ This project is open source and available under the [MIT License](LICENSE).
 - [Vite](https://vitejs.dev/) for the amazing build tool
 - [React](https://reactjs.org/) for the powerful UI library
 
+- <img width="1171" height="1011" alt="image" src="https://github.com/user-attachments/assets/37f99f29-d7ed-427a-a651-bc5c388e9239" />
+
+- <img width="834" height="885" alt="image" src="https://github.com/user-attachments/assets/1fc4ffaf-4c44-421f-bb29-2b04c2f30ff7" />
+
+
+
 ---
 
 **Made with ❤️ and lots of memes!**
